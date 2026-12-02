@@ -131,4 +131,4 @@ database error message instead of a generic, user-safe error page.
 
 ---
 
-*This assessment was conducted entirely within an authorised, self-hosted training lab environment (DVWA) for educational purposes as part of the SWYNEX Technologies internship program.*
+
